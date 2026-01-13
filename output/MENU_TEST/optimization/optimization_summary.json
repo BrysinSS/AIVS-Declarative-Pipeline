@@ -1,0 +1,12 @@
+{
+  "meta": {
+    "client_id": "MENU_TEST",
+    "generated_at": "2026-01-08T21:08:14.095487Z",
+    "source": "profile_raw.json"
+  },
+  "optimization_applied": false,
+  "notes": [
+    "Deterministic stub \u2014 no AI optimization applied",
+    "SSOT preserved unchanged"
+  ]
+}

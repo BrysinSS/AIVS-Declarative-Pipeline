@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "client_id": "DIRECT_TEST",
+    "generated_at": "2025-12-26T23:40:56.403332Z"
+  },
+  "inputs": {
+    "ssot_profile": "output\\DIRECT_TEST\\profile\\profile_raw.json",
+    "optimization_present": true,
+    "optimization_artifact": "output\\DIRECT_TEST\\optimization\\optimization_summary.json"
+  },
+  "summary": {
+    "phase_4_executed": true,
+    "optimization_applied": false
+  },
+  "notes": [
+    "Deterministic reporting stub",
+    "No business interpretation applied"
+  ]
+}

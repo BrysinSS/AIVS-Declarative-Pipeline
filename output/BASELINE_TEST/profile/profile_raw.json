@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "schema_version": "1.0",
+    "client_id": "BASELINE_TEST",
+    "generated_at": "2026-01-07T15:52:21.373658+00:00",
+    "execution_mode": "content-run"
+  },
+  "sources": {
+    "phase1": {
+      "html": {
+        "path": "output/BASELINE_TEST/parsed/html.json",
+        "present": true
+      },
+      "pdf": {
+        "path": "output/BASELINE_TEST/parsed/pdf.json",
+        "present": true
+      }
+    },
+    "phase2": {
+      "audit_before": {
+        "path": "output/BASELINE_TEST/audit/audit_before.json",
+        "present": true
+      }
+    }
+  },
+  "raw_data": {
+    "html": {
+      "source_path": "output/BASELINE_TEST/parsed/html.json",
+      "data": {
+        "documents": []
+      }
+    },
+    "pdf": {
+      "source_path": "output/BASELINE_TEST/parsed/pdf.json",
+      "data": {
+        "source": "pdf",
+        "documents": []
+      }
+    }
+  },
+  "audit_flags": {
+    "issues_detected": true,
+    "notes": []
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "meta": {
+    "client_id": "DECLARATIVE_TEST",
+    "generated_at": "2026-01-13T21:20:13.199490Z",
+    "source": "profile_raw.json"
+  },
+  "optimization_applied": false,
+  "notes": [
+    "Deterministic stub \u2014 no AI optimization applied",
+    "SSOT preserved unchanged"
+  ]
+}

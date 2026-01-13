@@ -1,0 +1,12 @@
+{
+  "meta": {
+    "client_id": "BASELINE_TEST",
+    "generated_at": "2026-01-07T15:52:21.391410Z",
+    "source": "profile_raw.json"
+  },
+  "optimization_applied": false,
+  "notes": [
+    "Deterministic stub \u2014 no AI optimization applied",
+    "SSOT preserved unchanged"
+  ]
+}

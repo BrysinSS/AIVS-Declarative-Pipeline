@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "source": "client_text_confirmed",
+    "language": "ru"
+  },
+  "entity": {
+    "type": "Restaurant",
+    "name": "Café De Oude Brug"
+  },
+  "organization": {
+    "name": "Café De Oude Brug",
+    "description": "Классическая европейская кухня"
+  },
+  "address": {
+    "street_address": "Brugstraat 12",
+    "postal_code": "6211 AB",
+    "city": "Maastricht",
+    "region": "Limburg",
+    "country": "Netherlands"
+  },
+  "contact": {
+    "telephone": "+31 43 201 23 45",
+    "email": "info@deoudebrug.nl"
+  },
+  "opening_hours": [
+    {
+      "days": ["Monday", "Tuesday", "Wednesday", "Thursday"],
+      "opens": "11:00",
+      "closes": "22:00"
+    },
+    {
+      "days": ["Friday", "Saturday"],
+      "opens": "11:00",
+      "closes": "23:00"
+    },
+    {
+      "days": ["Sunday"],
+      "opens": "12:00",
+      "closes": "21:00"
+    }
+  ],
+  "services": [
+    "Обеды",
+    "Ужины"
+  ],
+  "payment_methods": [
+    "Наличные",
+    "Банковские карты (PIN)",
+    "Кредитные карты"
+  ],
+  "same_as": [
+    "https://www.facebook.com/deoudebrug",
+    "https://www.instagram.com/deoudebrug"
+  ]
+}

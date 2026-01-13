@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "schema_version": "1.0",
+    "generated_at": "2025-12-18T17:45:00Z",
+    "audit_type": "post-optimization"
+  },
+  "inputs_checked": {
+    "profile_raw": true,
+    "optimization": false,
+    "reporting": false
+  },
+  "ssot_integrity": {
+    "profile_raw_unchanged": true,
+    "violations": []
+  },
+  "downstream_audit": {
+    "optimization": {
+      "present": false,
+      "issues": []
+    },
+    "reporting": {
+      "present": false,
+      "issues": []
+    }
+  },
+  "traceability": {
+    "complete": true,
+    "issues": []
+  }
+}

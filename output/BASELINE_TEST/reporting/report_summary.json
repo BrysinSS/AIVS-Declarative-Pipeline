@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "client_id": "BASELINE_TEST",
+    "generated_at": "2026-01-07T15:52:21.395416Z"
+  },
+  "inputs": {
+    "ssot_profile": "output\\BASELINE_TEST\\profile\\profile_raw.json",
+    "optimization_present": true,
+    "optimization_artifact": "output\\BASELINE_TEST\\optimization\\optimization_summary.json"
+  },
+  "summary": {
+    "phase_4_executed": true,
+    "optimization_applied": false
+  },
+  "notes": [
+    "Deterministic reporting stub",
+    "No business interpretation applied"
+  ]
+}

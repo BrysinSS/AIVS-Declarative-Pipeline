@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "client_id": "MENU_TEST",
+    "generated_at": "2026-01-08T21:08:14.095487Z"
+  },
+  "inputs": {
+    "ssot_profile": "output\\MENU_TEST\\profile\\profile_raw.json",
+    "optimization_present": true,
+    "optimization_artifact": "output\\MENU_TEST\\optimization\\optimization_summary.json"
+  },
+  "summary": {
+    "phase_4_executed": true,
+    "optimization_applied": false
+  },
+  "notes": [
+    "Deterministic reporting stub",
+    "No business interpretation applied"
+  ]
+}

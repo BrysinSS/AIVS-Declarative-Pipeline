@@ -1,0 +1,12 @@
+{
+  "meta": {
+    "client_id": "DIRECT_TEST",
+    "generated_at": "2025-12-26T23:40:56.395369Z",
+    "source": "profile_raw.json"
+  },
+  "optimization_applied": false,
+  "notes": [
+    "Deterministic stub \u2014 no AI optimization applied",
+    "SSOT preserved unchanged"
+  ]
+}

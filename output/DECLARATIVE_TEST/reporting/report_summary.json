@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "client_id": "DECLARATIVE_TEST",
+    "generated_at": "2026-01-13T21:20:13.209712Z"
+  },
+  "inputs": {
+    "ssot_profile": "output\\DECLARATIVE_TEST\\profile\\profile_raw.json",
+    "optimization_present": true,
+    "optimization_artifact": "output\\DECLARATIVE_TEST\\optimization\\optimization_summary.json"
+  },
+  "summary": {
+    "phase_4_executed": true,
+    "optimization_applied": false
+  },
+  "notes": [
+    "Deterministic reporting stub",
+    "No business interpretation applied"
+  ]
+}
